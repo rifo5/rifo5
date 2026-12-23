@@ -6,6 +6,7 @@ Kastamonu Üniversitesi Bilgisayar Mühendisliği öğrencisiyim. Web uygulamala
 
 | Proje | Açıklama | Teknolojiler |
 |---|---|---|
+| [Öğrenci Başarı Tahmini](https://github.com/rifo5/ogrenci-basari-tahmini) | Okulu bırakma ve mezuniyet tahmini yapan, nedenlerini açıklayan makine öğrenmesi projesi | Python, scikit-learn, SHAP |
 | [StudyMate AI](https://github.com/rifo5/studymate-ai) | Ders PDF'lerinden özet ve muhtemel sınav soruları çıkaran çalışma asistanı (geliştiriliyor) | React, FastAPI, OpenAI |
 | [Sessiz Köprü](https://github.com/rifo5/sessiz-kopru) | İşitme engelli hastalar ile hekimler için iletişim prototipi (ekip projesi) | Python, FastAPI, MediaPipe |
 | [Firmware Analysis Tool](https://github.com/rifo5/firmware-analysis-tool) | İkili dosyalar için statik analiz aracı | C++17 |
