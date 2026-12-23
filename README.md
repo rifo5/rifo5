@@ -6,11 +6,12 @@ Kastamonu Üniversitesi Bilgisayar Mühendisliği öğrencisiyim. Web uygulamala
 
 | Proje | Açıklama | Teknolojiler |
 |---|---|---|
-| [StudyMate AI](https://github.com/rifo5/studymate-ai) | Görev listesi ve Pomodoro ile çalışma asistanı (geliştiriliyor) | React, TypeScript, FastAPI |
+| [StudyMate AI](https://github.com/rifo5/studymate-ai) | Ders PDF'lerinden özet ve muhtemel sınav soruları çıkaran çalışma asistanı (geliştiriliyor) | React, FastAPI, OpenAI |
 | [Firmware Analysis Tool](https://github.com/rifo5/firmware-analysis-tool) | İkili dosyalar için statik analiz aracı | C++17 |
 | [Akıllı Sınıf İzleme Sistemi](https://github.com/rifo5/Akilli-Sinif-MVC-Sistemi) | Sınıf ölçümlerini gösteren web paneli | ASP.NET Core, SQL Server |
 | [Teknik Doküman Sadeleştirme AI](https://github.com/rifo5/teknik-dokuman-sadestirme-ai) | Teknik metinleri sade Türkçeye çeviren uygulama | n8n, Groq, Supabase |
 | [Zombi Saldırısı](https://github.com/rifo5/ZombiOyunu) | Dalga tabanlı 2B zombi oyunu | Python, Pygame |
+| [Türkçe Programlama Dili](https://github.com/rifo5/turkce-programlama-dili) | Türkçe komutlarla çalışan küçük bir yorumlayıcı | C++, Flask |
 
 ## Kullandığım teknolojiler
 
