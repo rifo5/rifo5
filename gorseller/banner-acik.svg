@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Rıfat Talha Keşkek, Bilgisayar Mühendisliği öğrencisi">
+<rect width="1200" height="320" rx="18" fill="#e6edf7"/>
+<g font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif">
+<text x="64" y="138" font-size="58" font-weight="700" fill="#14213a">Rıfat Talha Keşkek</text>
+<text x="66" y="188" font-size="26" fill="#4a5c7a">Bilgisayar Mühendisliği öğrencisi</text>
+<text x="66" y="224" font-size="26" fill="#4a5c7a">Kastamonu Üniversitesi</text>
+</g>
+<rect x="736" y="54" width="400" height="212" rx="12" fill="#ffffff" stroke="#c3d0e3" stroke-width="1.5"/>
+<g font-family="Consolas,'SF Mono',Menlo,monospace" font-size="25" fill="#14213a" xml:space="preserve">
+<text x="768" y="108"><tspan fill="#1d55c4">tamSayi</tspan> proje = <tspan fill="#a65a00">8</tspan></text>
+<text x="768" y="146"><tspan fill="#1d55c4">yazdir</tspan> proje</text>
+<line x1="736" y1="180" x2="1136" y2="180" stroke="#c3d0e3" stroke-width="1.5"/>
+<text x="768" y="231" fill="#0f7a4d">CIKTI: 8</text>
+</g>
+</svg>
